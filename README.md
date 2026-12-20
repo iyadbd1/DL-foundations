@@ -1,19 +1,17 @@
 # Deep Learning Foundations
 
-Hands-on notebooks and projects for learning deep learning with Python and PyTorch.
+Hands-on notebooks and small projects for learning deep learning with Python and PyTorch.
 
-## Project 01: Multilayer Perceptron
+## Projects
 
-The first project is a notebook covering an MLP training and evaluation workflow:
+- [01 - Multilayer Perceptron](01-MLP/) - Train and evaluate a PyTorch MLP for Iris classification.
 
-- [`01-MLP/pytorch_workflow.ipynb`](01-MLP/pytorch_workflow.ipynb)
+## Requirements
 
-### Setup
-
-Requires Python 3.14 or newer and [uv](https://docs.astral.sh/uv/).
+Python 3.14+ and [uv](https://docs.astral.sh/uv/).
 
 ```powershell
 cd 01-MLP
 uv sync
-uv run --with jupyterlab jupyter lab pytorch_workflow.ipynb
+uv run --with jupyterlab jupyter lab
 ```
